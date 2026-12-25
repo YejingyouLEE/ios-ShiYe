@@ -1,0 +1,30 @@
+# Local macOS and Xcode state
+.DS_Store
+._*
+xcuserdata/
+*.xcuserstate
+*.moved-aside
+DerivedData/
+build/
+.build/
+*.xcarchive
+*.xcresult
+*.app/
+*.ipa
+*.dSYM/
+
+# Developer signing and local configuration
+*.mobileprovision
+*.provisionprofile
+*.p8
+*.p12
+*.cer
+*.key
+*.pem
+.env
+.env.*
+Local.xcconfig
+
+# Personal documents and library data
+*.pdf
+books.json
